@@ -253,6 +253,10 @@ uv run netbox-mcp-server --transport http --port 9000       # Custom HTTP port
 
 ## Docker Usage
 
+For production deployment on Azure using ACR + Web App for Containers, see:
+
+- [docs/azure-webapp-acr-deployment.md](docs/azure-webapp-acr-deployment.md)
+
 ### Standard Docker Image
 
 Build and run the NetBox MCP server in a container:
